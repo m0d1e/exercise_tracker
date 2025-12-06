@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "886727242307",
+    "project_id": "exercise-tracker-24911",
+    "storage_bucket": "exercise-tracker-24911.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:886727242307:android:8a5fdb62c7af79f26f9af6",
+        "android_client_info": {
+          "package_name": "com.example.exercise_tracker_v2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAueqLCfo809v2sIMcaBk77UfEONKDd91c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
